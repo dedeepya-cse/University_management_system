@@ -1,0 +1,1 @@
+const role=localStorage.getItem("umsRole");const user=localStorage.getItem("umsUser");if(!role){location.href="../login.html"}document.getElementById("userName").textContent=user||"User";document.getElementById("avatar").textContent=(user||"U").charAt(0).toUpperCase();function logout(){localStorage.clear();location.href="../login.html"}

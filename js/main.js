@@ -1,0 +1,2 @@
+function showInfo(title,body){document.getElementById("modalTitle").textContent=title;document.getElementById("modalBody").textContent=body;new bootstrap.Modal(document.getElementById("infoModal")).show()}
+document.getElementById("contactForm")?.addEventListener("submit",e=>{e.preventDefault();alert("Thank you! Your message has been submitted successfully.");e.target.reset()});
